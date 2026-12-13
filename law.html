@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en-IE">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>2. The law | Who is responsible when software is wrong?</title>
+    <link
+      rel="preload"
+      href="fonts/zilla-slab-latin-700-normal.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <div class="shell">
+      <aside class="rail">
+        <p class="rail-title">
+          <a href="index.html">Horizon: who is responsible?</a>
+        </p>
+        <nav aria-label="Main">
+          <ol>
+            <li>
+              <a href="index.html"
+                ><span class="n"></span><span class="t">Home</span></a
+              >
+            </li>
+            <li>
+              <a href="case.html"
+                ><span class="n">1</span><span class="t">The case</span></a
+              >
+            </li>
+            <li>
+              <a href="law.html" aria-current="page"
+                ><span class="n">2</span><span class="t">The law</span></a
+              >
+            </li>
+            <li>
+              <a href="ethics.html"
+                ><span class="n">3</span><span class="t">The ethics</span></a
+              >
+            </li>
+            <li>
+              <a href="developers.html"
+                ><span class="n">4</span
+                ><span class="t">Developers and the EU</span></a
+              >
+            </li>
+            <li>
+              <a href="conclusion.html"
+                ><span class="n">5</span><span class="t">Conclusion</span></a
+              >
+            </li>
+            <li>
+              <a href="references.html"
+                ><span class="n"></span><span class="t">References</span></a
+              >
+            </li>
+          </ol>
+        </nav>
+        <p class="rail-foot">
+          CA2, Legal and Ethical Issues in Computing<br />Dundalk Institute of
+          Technology, 2026<br />David Adekeye
+        </p>
+      </aside>
+      <main id="main">
+        <article>
+          <h1>2. The law</h1>
+          <h2>The old rule</h2>
+          <p>
+            Up to 2000, section 69 of the Police and Criminal Evidence Act 1984
+            dealt with computer evidence in criminal trials. If the prosecution
+            wanted to rely on something a computer produced, it had to show that
+            the computer was working properly at the time (Ministry of Justice
+            2025).
+          </p>
+          <h2>Why it was removed</h2>
+          <p>
+            In 1997 the Law Commission said the rule wasn't doing much good and
+            recommended getting rid of it. Parliament agreed, and section 69 was
+            repealed by the Youth Justice and Criminal Evidence Act 1999
+            (Ministry of Justice 2025). The thinking was that computers were
+            reliable enough, and proving it every time just slowed trials down.
+          </p>
+          <h2>What replaced it</h2>
+          <p>
+            Nothing was written to replace it. Instead the courts started to
+            presume that a computer was working correctly unless someone showed
+            evidence that it wasn't (Ministry of Justice 2025).
+          </p>
+          <p>
+            That sounds reasonable until you think about who has to do the
+            showing. In the Horizon cases it was the sub-postmaster. They had no
+            access to the system's code, its error logs or Fujitsu's records.
+            The Post Office had all of that. So the person with the least
+            information had to prove the computer was wrong, and in practice
+            that was almost impossible.
+          </p>
+          <figure class="shot">
+            <picture
+              ><source
+                media="(max-width: 600px)"
+                srcset="images/burden-of-proof-mobile.png" />
+              <img
+                src="images/burden-of-proof.png"
+                alt="Two panels. Before 2000, under section 69 of PACE 1984, the prosecution had to show the computer was working properly. From 2000, the computer is presumed to have worked correctly and the defendant must find evidence it was wrong."
+                width="1200"
+                height="485"
+                style="width: 100%; height: auto"
+            /></picture>
+            <figcaption>
+              Figure 3: Who had to prove what. My own diagram, based on Ministry
+              of Justice (2025).
+            </figcaption>
+          </figure>
+          <h2>The problem with the presumption</h2>
+          <p>
+            As a software student, the presumption doesn't sit right with me.
+            Almost all software has bugs. Some of them only show up in rare
+            situations, and the program can look like it's working fine while it
+            gives a wrong answer. A system as big as Horizon, used in thousands
+            of branches every day, was always going to have some.
+          </p>
+          <p>
+            In Video 2, Steven Murdoch from UCL makes a similar point. He
+            explains why Horizon's output couldn't just be trusted, and why the
+            people relying on it should have asked harder questions.
+          </p>
+          <figure class="video">
+            <!-- Starts at 14:55. Check the end point and change end= if the topic finishes earlier or later. -->
+            <iframe
+              src="https://www.youtube-nocookie.com/embed/hBJm9ZYqL10?start=895&amp;controls=0&amp;rel=0&amp;end=1020"
+              title="Computerphile: Steven Murdoch on the reliability of evidence from Horizon"
+              loading="lazy"
+              allowfullscreen
+            ></iframe>
+            <figcaption>
+              Video 2: Steven Murdoch of UCL on why evidence from Horizon could
+              not simply be trusted (Computerphile 2021).
+            </figcaption>
+          </figure>
+          <h2>Reform</h2>
+          <p>
+            In January 2025 the Ministry of Justice asked for evidence on
+            whether the presumption should change. It admitted that the Horizon
+            scandal had exposed problems with it. It also pointed out the other
+            side: making the prosecution prove every computer was working could
+            slow down a huge number of ordinary cases, since nearly all evidence
+            now comes from some kind of device (Ministry of Justice 2025).
+          </p>
+          <p>
+            I can see both sides, but I don't think the old rule was the real
+            problem. The problem was that the presumption only works if whoever
+            supplies the evidence is honest about what they know. When that
+            trust broke down, sub-postmasters had nothing to fall back on.
+          </p>
+        </article>
+        <div class="pager">
+          <a href="case.html"><span class="dir">Previous</span>1. The case</a
+          ><a class="next" href="ethics.html"
+            ><span class="dir">Next</span>3. The ethics</a
+          >
+        </div>
+      </main>
+    </div>
+  </body>
+</html>

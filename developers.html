@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en-IE">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>
+      4. Developers and the EU | Who is responsible when software is wrong?
+    </title>
+    <link
+      rel="preload"
+      href="fonts/zilla-slab-latin-700-normal.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <div class="shell">
+      <aside class="rail">
+        <p class="rail-title">
+          <a href="index.html">Horizon: who is responsible?</a>
+        </p>
+        <nav aria-label="Main">
+          <ol>
+            <li>
+              <a href="index.html"
+                ><span class="n"></span><span class="t">Home</span></a
+              >
+            </li>
+            <li>
+              <a href="case.html"
+                ><span class="n">1</span><span class="t">The case</span></a
+              >
+            </li>
+            <li>
+              <a href="law.html"
+                ><span class="n">2</span><span class="t">The law</span></a
+              >
+            </li>
+            <li>
+              <a href="ethics.html"
+                ><span class="n">3</span><span class="t">The ethics</span></a
+              >
+            </li>
+            <li>
+              <a href="developers.html" aria-current="page"
+                ><span class="n">4</span
+                ><span class="t">Developers and the EU</span></a
+              >
+            </li>
+            <li>
+              <a href="conclusion.html"
+                ><span class="n">5</span><span class="t">Conclusion</span></a
+              >
+            </li>
+            <li>
+              <a href="references.html"
+                ><span class="n"></span><span class="t">References</span></a
+              >
+            </li>
+          </ol>
+        </nav>
+        <p class="rail-foot">
+          CA2, Legal and Ethical Issues in Computing<br />Dundalk Institute of
+          Technology, 2026<br />David Adekeye
+        </p>
+      </aside>
+      <main id="main">
+        <article>
+          <h1>4. Developers and the EU</h1>
+          <h2>The BCS code</h2>
+          <p>
+            BCS, the Chartered Institute for IT, has a Code of Conduct for
+            people working in the industry. It is built around four principles:
+            public interest, professional competence and integrity, duty to
+            relevant authority, and duty to the profession (BCS n.d.).
+          </p>
+          <figure class="shot">
+            <img
+              src="images/bcs-principles.png"
+              alt="The four BCS Code of Conduct principles in four boxes: public interest (highlighted as most relevant to Horizon), professional competence and integrity, duty to relevant authority, and duty to the profession."
+              width="1200"
+              height="264"
+              style="width: 100%; height: auto"
+            />
+            <figcaption>
+              Figure 4: The four principles of the BCS Code of Conduct. My own
+              graphic, based on BCS (n.d.).
+            </figcaption>
+          </figure>
+          <p>
+            Public interest is the one that matters most here. The code says
+            members shouldn't misrepresent or hold back information about how a
+            system performs (BCS n.d.). If a developer knows a system can show
+            money missing when it isn't, keeping quiet about that isn't just a
+            business decision between them and the client. Real people outside
+            the company are affected.
+          </p>
+          <h2>What went wrong technically</h2>
+          <p>
+            Video 3 explains this well. Murdoch goes through the basic rules any
+            system handling money is supposed to follow, and shows how Horizon
+            broke each one. For example, a transaction could be half recorded,
+            or the same one could end up recorded twice.
+          </p>
+          <figure class="video">
+            <!-- 7:06 to 11:33 covers the four ACID properties, each with a Horizon failure. -->
+            <iframe
+              src="https://www.youtube-nocookie.com/embed/hBJm9ZYqL10?start=426&amp;controls=0&amp;rel=0&amp;end=693"
+              title="Computerphile: how Horizon broke the basic rules of transaction systems"
+              loading="lazy"
+              allowfullscreen
+            ></iframe>
+            <figcaption>
+              Video 3: How Horizon broke the basic rules of a reliable
+              transaction system (Computerphile 2021).
+            </figcaption>
+          </figure>
+          <p>
+            From watching it and reading about the case, I'd take three habits
+            into my own work:
+          </p>
+          <ul>
+            <li>
+              keep logs that can't be quietly changed, so anyone can check a
+              result later
+            </li>
+            <li>
+              write down known bugs and tell the client about them in writing
+            </li>
+            <li>
+              build systems so a user can see how a number was worked out, not
+              just the number
+            </li>
+          </ul>
+          <h2>The new EU law</h2>
+          <p>
+            The EU has a new Product Liability Directive, Directive (EU)
+            2024/2853, which replaces the old one from 1985. The big change for
+            developers is that software now clearly counts as a product. That
+            includes apps, cloud services and AI systems. If defective software
+            causes certain kinds of harm, the people who made it can be held
+            liable.
+          </p>
+          <p>
+            It also changes who has to prove things. A court can order the
+            company to hand over evidence about its product, and if it doesn't,
+            the product can be presumed to be defective (Directive 2024/2853).
+            That's almost the reverse of what happened with Horizon. The side
+            that holds the information has to explain it, instead of the person
+            on the other end.
+          </p>
+          <h2>Its limits</h2>
+          <p>
+            It wouldn't have fixed Horizon, though. It covers things like
+            personal injury, damage to property and loss of data, but not purely
+            financial loss, and the Horizon shortfalls were financial. It also
+            only applies to products put on the market from 9 December 2026.
+            Ireland has to bring it into Irish law, and until then the older
+            Liability for Defective Products Act 1991 still applies here. So the
+            law is moving in the right direction, but it still can't replace
+            developers doing the right thing in the first place.
+          </p>
+        </article>
+        <div class="pager">
+          <a href="ethics.html"
+            ><span class="dir">Previous</span>3. The ethics</a
+          ><a class="next" href="conclusion.html"
+            ><span class="dir">Next</span>5. Conclusion</a
+          >
+        </div>
+      </main>
+    </div>
+  </body>
+</html>

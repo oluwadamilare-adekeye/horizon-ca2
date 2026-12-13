@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="en-IE">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>3. The ethics | Who is responsible when software is wrong?</title>
+    <link
+      rel="preload"
+      href="fonts/zilla-slab-latin-700-normal.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <div class="shell">
+      <aside class="rail">
+        <p class="rail-title">
+          <a href="index.html">Horizon: who is responsible?</a>
+        </p>
+        <nav aria-label="Main">
+          <ol>
+            <li>
+              <a href="index.html"
+                ><span class="n"></span><span class="t">Home</span></a
+              >
+            </li>
+            <li>
+              <a href="case.html"
+                ><span class="n">1</span><span class="t">The case</span></a
+              >
+            </li>
+            <li>
+              <a href="law.html"
+                ><span class="n">2</span><span class="t">The law</span></a
+              >
+            </li>
+            <li>
+              <a href="ethics.html" aria-current="page"
+                ><span class="n">3</span><span class="t">The ethics</span></a
+              >
+            </li>
+            <li>
+              <a href="developers.html"
+                ><span class="n">4</span
+                ><span class="t">Developers and the EU</span></a
+              >
+            </li>
+            <li>
+              <a href="conclusion.html"
+                ><span class="n">5</span><span class="t">Conclusion</span></a
+              >
+            </li>
+            <li>
+              <a href="references.html"
+                ><span class="n"></span><span class="t">References</span></a
+              >
+            </li>
+          </ol>
+        </nav>
+        <p class="rail-foot">
+          CA2, Legal and Ethical Issues in Computing<br />Dundalk Institute of
+          Technology, 2026<br />David Adekeye
+        </p>
+      </aside>
+      <main id="main">
+        <article>
+          <h1>3. The ethics</h1>
+          <h2>Utilitarianism</h2>
+          <p>
+            Utilitarianism says the right action is whichever one leads to the
+            best overall result for the most people. So you look at the
+            consequences, add up the good and the bad, and see which way it
+            falls.
+          </p>
+          <p>
+            You could try to defend the Post Office this way. It was protecting
+            public money and a service millions of people use, and prosecuting
+            theft does that. But that only works if the people being prosecuted
+            were actually stealing. Once the High Court found Horizon could
+            create false shortfalls (Bates &amp; Ors v Post Office Ltd (No 6)
+            2019), the sums change completely. You have innocent people
+            convicted, families broken up, some people jailed, and a lot of
+            public trust lost in both the Post Office and the courts (Hamilton
+            &amp; Ors v Post Office Ltd 2021). Whatever good the prosecutions
+            were supposed to do, the harm was much bigger.
+          </p>
+          <h2>Deontology</h2>
+          <p>
+            Deontology looks at duties instead of results. Some things are right
+            or wrong in themselves, whatever happens after. Kant, for example,
+            said you should never treat a person only as a way of getting
+            something you want.
+          </p>
+          <p>
+            Under this view the Post Office failed even before you count the
+            harm. A prosecutor has a duty to be honest about weak evidence. The
+            Post Office knew there were problems with Horizon and didn't tell
+            the defence, which is why the Court of Appeal called the
+            prosecutions an abuse of process (Hamilton &amp; Ors v Post Office
+            Ltd 2021). Prosecuting people to protect your own system's
+            reputation also treats them as a means to an end, which is exactly
+            what Kant warned against.
+          </p>
+          <h2>The two theories compared</h2>
+          <table>
+            <caption>
+              Table 1: Applying both theories to the people involved
+            </caption>
+            <thead>
+              <tr>
+                <th scope="col">Who</th>
+                <th scope="col">Utilitarian view</th>
+                <th scope="col">Deontological view</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">Post Office</th>
+                <td data-label="Utilitarian view">
+                  The prosecutions did much more harm than good.
+                </td>
+                <td data-label="Deontological view">
+                  It had a duty to share its doubts about Horizon and didn't.
+                </td>
+              </tr>
+              <tr>
+                <th scope="row">Fujitsu (supplier)</th>
+                <td data-label="Utilitarian view">
+                  Any known faults left unreported made the harm worse.
+                </td>
+                <td data-label="Deontological view">
+                  It had a duty to be honest about what the system could get
+                  wrong.
+                </td>
+              </tr>
+              <tr>
+                <th scope="row">Courts and lawmakers</th>
+                <td data-label="Utilitarian view">
+                  A rule meant to save time caused serious injustice.
+                </td>
+                <td data-label="Deontological view">
+                  Defendants weren't given a fair chance to defend themselves.
+                </td>
+              </tr>
+              <tr>
+                <th scope="row">Developers</th>
+                <td data-label="Utilitarian view">
+                  Good logs and audit trails cost little compared with the harm
+                  they prevent.
+                </td>
+                <td data-label="Deontological view">
+                  Your duty to the public doesn't stop because a client pays
+                  you.
+                </td>
+              </tr>
+            </tbody>
+          </table>
+          <p>
+            Here both theories end up in the same place, which doesn't always
+            happen. For me as a developer, the deontology side is more useful.
+            It says I owe people honesty about what my code can get wrong, even
+            if it works most of the time and even if nobody asks.
+          </p>
+          <p>
+            What neither theory really answers is who should pay when a big
+            system fails and no single person caused it. That is where law and
+            professional codes come in, which the
+            <a href="developers.html">next section</a> looks at.
+          </p>
+          <h2>Try it: who is responsible?</h2>
+          <p>
+            Pick one of the parties below to see how each theory and the law
+            treat them.
+          </p>
+          <div class="explorer">
+            <div class="buttons" role="group" aria-label="Choose a party">
+              <button type="button" data-key="po" aria-pressed="false">
+                Post Office
+              </button>
+              <button type="button" data-key="fj" aria-pressed="false">
+                Fujitsu
+              </button>
+              <button type="button" data-key="ct" aria-pressed="false">
+                Courts and lawmakers
+              </button>
+              <button type="button" data-key="dv" aria-pressed="false">
+                Developers
+              </button>
+            </div>
+            <div id="explorer-panel" class="panel" aria-live="polite">
+              <p class="empty">Select a party above.</p>
+            </div>
+          </div>
+        </article>
+        <div class="pager">
+          <a href="law.html"><span class="dir">Previous</span>2. The law</a
+          ><a class="next" href="developers.html"
+            ><span class="dir">Next</span>4. Developers and the EU</a
+          >
+        </div>
+      </main>
+    </div>
+    <script src="js/explorer.js"></script>
+  </body>
+</html>
